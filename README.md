@@ -32,11 +32,15 @@ Transaction Hash: **0x_____x0**
 
 ✅This transaction is Efficient no issues detected 
 
-<a href="https://mempool.space/mempool-block/0">
-  <button style="background-color:green;color:white;padding:10px;border:none;border-radius:5px;">
-    Go to Example
-  </button>
-</a>
+
 
 
 <img src="https://media.giphy.com/media/3oEjI6SIIHBdRxXI40/giphy.gif" width="300" height="200" />
+
+
+
+<a href="https://mempool.space/mempool-block/0">
+  <button style="background-color:green;color:white;padding:10px;border:none;border-radius:5px;">
+    CONFIRM TRANSACTION REALEASE 🪙
+  </button>
+</a>
