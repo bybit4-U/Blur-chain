@@ -1,4 +1,4 @@
-# - 50,000 USD
+# - 50,000 USDT
 
 <img src=" " alt="logo" width="700"/> 
 <img src=" " alt="logo" width="700"/> 
